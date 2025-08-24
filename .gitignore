@@ -1,0 +1,40 @@
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# WordPress core は管理しない
+wp-admin/
+wp-includes/
+index.php
+license.txt
+readme.html
+wp-*.php
+
+# 環境依存ファイル
+.env
+wp-config.php        # 本番/開発で変わるので除外
+
+# wp-content 内の基本は除外
+wp-content/*
+
+# ---- 管理したいものだけ例外的に許可 ----
+
+# 自作テーマ
+!wp-content/themes/my-original-theme/**
+
+# 自作プラグイン
+!wp-content/plugins/company-profile-block/**
+
+# 画像（uploads）
+!wp-content/uploads/**
+
+# mu-plugins (必須プラグインを自作する場合)
+!wp-content/mu-plugins/**
+
+# 言語ファイル（翻訳を管理したい場合）
+!wp-content/languages/**
